@@ -1,6 +1,11 @@
-create config file:
+create config file: 
+
 ~/.pip/pip.conf
+
 add contex:
+
 [global]
+
 index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+
 proxy=http://yourproxy
